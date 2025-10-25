@@ -1,6 +1,6 @@
 const crypto = require("crypto");
 
-const secret = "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"; // ex: shpss_1234567890abcdef
+const secret = process.env.SHOPIFY_WEBHOOK_SECRET; // ex: shpss_1234567890abcdef
 const body = JSON.stringify({
   id: 123456,
   line_items: [
